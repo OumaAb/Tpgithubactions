@@ -35,4 +35,4 @@ jobs:
         run: docker build -t myapp:${{ github.sha }} .
 
       - name: Confirmer le build
-        run: echo "Image construite avec le tag myapp:${{GITHUB_SHA}}"
+        run: echo "Image construite avec le tag myapp:${GITHUB_SHA}"
