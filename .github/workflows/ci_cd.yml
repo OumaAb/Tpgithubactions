@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 jobs:
   test:
-   runs-on: ubuntu-latest
+   runs-on: self-hosted
    steps:
      - name: Recuperer le code
        uses: actions/checkout@v4
@@ -30,7 +30,7 @@ jobs:
          flake8 app.py --max-line-length=88
   buid:
     needs: test
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     steps:
       - name: Recuperer le code
         uses: actions/checkout@v4
