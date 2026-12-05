@@ -10,7 +10,7 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: Recuperer le code
-       uses: actions/checkouts@v4
+       uses: actions/checkout@v4
 
      - name: Installer Python
        uses: actions/setup-python@v5 
